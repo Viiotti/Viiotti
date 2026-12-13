@@ -51,7 +51,7 @@ class RafaelViotti:
 
 ## 🛠 Flagship Architecture: Hermes Public Showcase
 
-**Hermes** is a self-hosted subagentic RAG platform built and operated end to end on dedicated Linux infrastructure:
+**Hermes** is a self-hosted subagentic RAG platform, built on top of the open-source Hermes Agent runtime and operated end to end on dedicated Linux infrastructure:
 
 - **Bounded Multi-Agent Orchestration:** LangGraph-based execution engine with depth-one subagent delegation, isolated child contexts, centralized validation, and **MCP protocols** for read-only semantic memory bridges.
 - **Multi-Domain Vector Retrieval:** Self-hosted Qdrant deployment featuring a **Multi-Domain** collection architecture with per-domain isolation and local vector generation via Ollama (`nomic-embed-text`, `768d`).
