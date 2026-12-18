@@ -41,6 +41,51 @@ class RafaelViotti:
 
 ---
 
+## 🧪 Practical uses (run locally)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [`operational-rag-lab`](https://github.com/Viiotti/operational-rag-lab)
+**Current state is not a citation.** A historical report is not proof that a backup is available now; the lab checks a separate read-only catalog lookup and keeps a failed read unconfirmed.
+<br><br>
+`python3 lab.py` · `synthetic · offline`
+
+</td>
+<td width="50%" valign="top">
+
+### [`evaluator-check-lab`](https://github.com/Viiotti/evaluator-check-lab)
+**Evaluator contract.** A correct answer can fail when the evaluator demands an order that carries no meaning; shows exact vs order-invariant policies and their limit.
+<br><br>
+`python3 lab.py` · `synthetic · offline`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [`failed-read-lab`](https://github.com/Viiotti/failed-read-lab)
+**A failed read is not a state claim.** One injected line fabricates a removed state and the regression test turns red; restore it and the test is green.
+<br><br>
+`node --test demo.test.mjs` · `synthetic · offline`
+
+</td>
+<td width="50%" valign="top">
+
+### [`bounded-delegation-lab`](https://github.com/Viiotti/bounded-delegation-lab)
+**Delegation boundary.** A leaf agent cannot spawn agents or write memory; unknown actions and missing policy fail closed. Synthetic contract, not Hermes code.
+<br><br>
+`python3 lab.py` · `synthetic · offline`
+
+</td>
+</tr>
+</table>
+
+Independent, small synthetic demos for one idea each — offline, stdlib-only; not products and not Hermes components.
+
+---
+
 ## 🔭 Focus & Engineering Philosophy
 
 - **Operational Reliability First:** Grounded in a **Systems & Reliability Foundation** across NOC monitoring and operational integrity. Agentic systems are engineered around recoverability, telemetry, and strict network boundaries.
@@ -50,6 +95,8 @@ class RafaelViotti:
 ---
 
 ## 🛠 Flagship Architecture: Hermes Public Showcase
+
+*Architecture documentation — no runnable code.*
 
 **Hermes** is a self-hosted subagentic RAG platform, built on top of the open-source Hermes Agent runtime and operated end to end on dedicated Linux infrastructure:
 
